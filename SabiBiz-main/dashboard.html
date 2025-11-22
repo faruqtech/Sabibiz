@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>SabiBiz - Dashboard</title>
+
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50 min-h-screen text-gray-900">
+    <!-- NAVBAR -->
+    <!-- NAVBAR -->
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full bg-black/20 backdrop-blur-lg shadow-sm z-50">
+  <div class="w-full px-4 py-4 flex items-center justify-between">
+
+    <!-- LOGO -->
+    <h1 class="text-xl font-bold">
+      Sabi<span class="text-[#2606D2]">Biz</span>
+    </h1>
+
+    <!-- DESKTOP NAV -->
+    <nav class="hidden md:flex items-center gap-5 font-medium text-gray-700">
+      <a href="./dashboard.html" class="text-[#2606D2] font-semibold">Dashboard</a>
+      <a href="./pages/sales.html" class="hover:text-[#2606D2]">Sales</a>
+      <a href="./pages/expenses.html" class="hover:text-[#2606D2]">Expenses</a>
+      <a href="./pages/analytics.html" class="hover:text-[#2606D2]">Analytics</a>
+      <a href="./pages/Ai.html" class="hover:text-[#2606D2]">Sabi-ai</a>
+      <a href="./pages/settings.html" class="hover:text-[#2606D2]">Settings</a>
+
+      <a href="./login.html" class="text-red-500 font-semibold hover:underline">Logout</a>
+    </nav>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button id="menuBtn" class="md:hidden text-2xl focus:outline-none">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="md:hidden hidden flex-col bg-black/20 backdrop-blur-lg px-6 pb-4 shadow-md">
+    <a href="./dashboard.html" class="py-2 border-b hover:text-[#2606D2]">Dashboard</a>
+    <a href="./pages/sales.html" class="py-2 border-b hover:text-[#2606D2]">Sales</a>
+    <a href="./pages/expenses.html" class="py-2 border-b hover:text-[#2606D2]">Expenses</a>
+    <a href="./pages/analytics.html" class="py-2 border-b hover:text-[#2606D2]">Analytics</a>
+    <a href="./pages/Ai.html" class="py-2 border-b hover:text-[#2606D2]">Sabi-ai</a>
+    <a href="./pages/settings.html" class="py-2 border-b hover:text-[#2606D2]">Settings</a>
+    <a href="./login.html" class="py-2 text-red-500 font-semibold hover:underline">Logout</a>
+  </div>
+</header>
+
+
+
+    <!-- MAIN CONTENT -->
+    <main class="px-6 py-6 max-w-4xl mx-auto pt-28">
+      <h2 class="text-2xl font-semibold mb-5">Dashboard Overview</h2>
+
+      <!-- SUMMARY CARDS -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+        <div class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-sm text-gray-500">Total Sales</p>
+          <h3 class="text-2xl font-bold mt-1">₦0.00</h3>
+        </div>
+
+        <!-- Expenses -->
+        <div class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-sm text-gray-500">Total Expenses</p>
+          <h3 class="text-2xl font-bold mt-1">₦0.00</h3>
+        </div>
+
+        <!-- Profit -->
+        <div class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-sm text-gray-500">Profit</p>
+          <h3 class="text-2xl font-bold mt-1">₦0.00</h3>
+        </div>
+
+        <!-- Best Product -->
+        <div class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-sm text-gray-500">Best Selling Product</p>
+          <h3 class="text-xl font-semibold mt-1">None yet</h3>
+        </div>
+      </div>
+
+      <!-- QUICK ACTIONS -->
+      <h3 class="text-xl font-semibold mb-3">Quick Actions</h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+        <a
+          href="./pages/sales.html"
+          class="bg-[#2606D2] text-white py-4 rounded-xl text-center font-medium hover:opacity-90 transition"
+        >
+          Add Sale
+        </a>
+
+        <a
+          href="./pages/expenses.html"
+          class="border border-[#2606D2] text-[#2606D2] py-4 rounded-xl text-center font-medium hover:bg-[#2606D210] transition"
+        >
+          Add Expense
+        </a>
+
+        <a
+          href="./pages/Ai.html"
+          class="border border-gray-300 py-4 rounded-xl text-center font-medium hover:bg-gray-100 transition"
+        >
+          Ask AI Assistant
+        </a>
+      </div>
+
+      <h3 class="text-xl font-semibold mb-3">Recent Activity</h3>
+
+      <div class="bg-white rounded-xl p-5 shadow-sm border">
+        <p class="text-gray-500 text-center py-4">
+          No activity yet — start by adding a sale or expense.
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
